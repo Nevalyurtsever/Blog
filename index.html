@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Tab Navigation</title>
+
+  <!-- Font Awesome CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="phone">
+  <!-- Content Sections -->
+  <div class="content about show">
+    <div class="text">
+      <h1>About Me</h1>
+      <p>I am Front-End Developer</p>
+    </div>
+  </div>
+
+  <div class="content blog">
+    <div class="text">
+      <h1>Blog</h1>
+      <p>Here are my articles</p>
+    </div>
+  </div>
+
+  <div class="content map">
+    <div class="text">
+      <h1>RoadMap</h1>
+      <p>My Life RoadMap</p>
+    </div>
+  </div>
+
+  <div class="content contact">
+    <div class="text">
+      <h1>Contact</h1>
+      <p>You can contact me using the links here</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li class="active">
+        <i class="fa-solid fa-address-card"></i>
+        <p>About Me</p>
+      </li>
+      <li>
+        <i class="fa-brands fa-github"></i>
+        <p>Blog</p>
+      </li>
+      <li>
+        <i class="fa-solid fa-map-location-dot"></i>
+        <p>Roadmap</p>
+      </li>
+      <li>
+        <i class="fa-solid fa-envelope"></i>
+        <p>Contact</p>
+      </li>
+    </ul>
+  </nav>
+</div>
+
+<!-- JS -->
+<script src="app.js"></script>
+
+</body>
+</html>
